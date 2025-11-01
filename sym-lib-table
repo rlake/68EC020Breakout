@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "68EC020Breakout")(type "KiCad")(uri "${KIPRJMOD}/68EC020Breakout.kicad_sym")(options "")(descr ""))
+)
